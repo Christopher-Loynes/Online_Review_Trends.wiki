@@ -1,6 +1,6 @@
 **The ‘Data’ folder contains 4 folders:**
 
-**_1) AOComReviews_Reevoo.csv:** 471 reviews scraped from www.reevoo.com
+**_1) AOComReviews_Reevoo.csv:_** 471 reviews scraped from www.reevoo.com
 
 **_2) Currys_Normalised_All_Reviews_Reevoo.csv:_** 26,682 normalised tweets from www.reevoo.com
 
