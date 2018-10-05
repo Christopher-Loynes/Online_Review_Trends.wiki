@@ -1,4 +1,4 @@
-**The ‘Data’ folder contains 4 folders:**
+**The ‘Data’ folder contains 3 files:**
 
 **_1) AOComReviews_Reevoo.csv:_** 471 reviews scraped from www.reevoo.com
 
